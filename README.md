@@ -1,47 +1,50 @@
 <p align="center">
   <a href="https://nguyenvoanhduy.github.io/">
-    <img src="./assets/galaxy-banner.gif" width="100%" alt="Anh Duy — mở portfolio galaxy tương tác với chữ động và hiệu ứng du hành." />
+    <img src="./assets/galaxy-banner.gif" width="100%" alt="Anh Duy: open the interactive 3D galaxy portfolio." />
   </a>
 </p>
 
 <p align="center">
-  <strong>Xin chào, mình là Anh Duy.</strong><br />
-  Mình xây dựng các dự án web và khám phá cách đưa AI vào những trải nghiệm hữu ích.
+  <strong>Hi, I'm Anh Duy.</strong> I build web apps, AI agents and desktop apps,<br />
+  from a small idea to something people use every day.<br />
+  <sub>Xin chào, mình là Anh Duy. Mình xây dựng ứng dụng web, AI agent và ứng dụng desktop.</sub>
 </p>
 
 <p align="center">
-  <a href="https://nguyenvoanhduy.github.io/">Portfolio galaxy ↗</a> ·
-  <a href="#-trạm-công-nghệ">Công nghệ</a> ·
-  <a href="#-những-chuyến-bay">Dự án</a> ·
-  <a href="https://github.com/nguyenvoanhduy?tab=repositories">Khám phá các repo</a>
+  <a href="https://nguyenvoanhduy.github.io/"><img alt="3D galaxy portfolio" src="https://img.shields.io/badge/3D_galaxy-portfolio-7c5cff?style=for-the-badge&labelColor=0b1026" /></a>
+  <a href="https://nguyenvoanhduy.github.io/projects/"><img alt="All projects" src="https://img.shields.io/badge/21_projects-7_live-27c3c8?style=for-the-badge&labelColor=0b1026" /></a>
+  <a href="https://nguyenvoanhduy.github.io/projects/download/"><img alt="Download Nhắn" src="https://img.shields.io/badge/download-Nh%E1%BA%AFn-3fb950?style=for-the-badge&labelColor=0b1026" /></a>
 </p>
 
 ---
 
-### 🛰️ Trạm công nghệ
+### 🚀 Featured flights
 
-Những công nghệ mình sử dụng trong các dự án:
-
-| Giao diện | Backend | Dữ liệu & công cụ |
+| Project | What it is | Stack |
 | :--- | :--- | :--- |
-| React · Next.js | Node.js · NestJS · Express | PostgreSQL · MySQL |
-| TypeScript · JavaScript | REST API · JWT | Docker · Git |
-| Tailwind CSS · Material UI | Tích hợp Gemini AI | Redis · Kafka |
+| **[Nhắn](https://github.com/nguyenvoanhduy/nhan)** · [download](https://nguyenvoanhduy.github.io/projects/download/) | Open-source desktop chat app for personal Zalo accounts on Windows, macOS and Linux. Local-first, MIT-licensed, 100% Rust. | Rust · Dioxus · Tokio · SQLite FTS5 |
+| **[Balii E-commerce](https://github.com/nguyenvoanhduy/Balii-ecommerce-platform)** · [live](https://balii.ntthuha.id.vn) | Online sleepwear store with a storefront and an admin side: catalog, cart, checkout, accounts. Graduation project. | Next.js · NestJS · PostgreSQL · Redis · Docker |
+| **[Sân Đình Ngũ Hành](https://github.com/nguyenvoanhduy/san-dinh-ngu-hanh)** · [play](https://nguyenvoanhduy.github.io/san-dinh-ngu-hanh/) | Multiplayer 3D web game in a low-poly village courtyard: Vietnamese zodiac, elements and compatibility with other players. | TypeScript · React Three Fiber · Socket.IO |
+| **[ChatBoxAI](https://github.com/nguyenvoanhduy/ChatBoxAI)** | AI assistant that helps students look up information, class schedules and study questions. | React · Express · MySQL · Gemini |
+| **[QR Code Generator](https://github.com/nguyenvoanhduy/qr-code-generator)** | Turn a link into a QR code. One small, useful action. | HTML · JavaScript |
 
-### 🚀 Những chuyến bay
+### 🌌 Beyond GitHub
 
-| Dự án | Mình đang xây dựng gì? | Công nghệ |
+Most of my work runs in production for real businesses, so the code is private. The
+[project portfolio](https://nguyenvoanhduy.github.io/projects/) describes them in detail:
+
+- **Chatbots on Zalo and Facebook** for sales, soil-care advice and contract paperwork, plus one inbox to watch them all.
+- **AI agents and data tools**: a crop journal for export pomelo and durian, growing-area registration dossiers, content on autopilot, social listening.
+- **Business systems**: a quotation assistant, a farm-produce trading platform, a shared inbox, sales lead assignment.
+
+### 🛰️ Tech station
+
+| Interface & apps | Backend & AI | Data & operations |
 | :--- | :--- | :--- |
-| **[Balii E-commerce](https://github.com/nguyenvoanhduy/Balii-ecommerce-platform)** | Đồ án thương mại điện tử với giao diện mua sắm, quản trị và kiến trúc backend microservices đang được phát triển. | Next.js · NestJS · PostgreSQL · Docker |
-| **[ChatBoxAI](https://github.com/nguyenvoanhduy/ChatBoxAI)** | Dự án trợ lý AI hỗ trợ sinh viên tra cứu thông tin và hỏi đáp về học tập. | React · Express · MySQL · Gemini |
-| **[QR Code Generator](https://github.com/nguyenvoanhduy/qr-code-generator)** | Công cụ tạo mã QR trên nền web. | HTML · JavaScript |
-
-### 🌌 Nhật ký hành trình
-
-- **Xây dựng:** các ứng dụng web từ giao diện đến backend.
-- **Khám phá:** AI và những cách ứng dụng vào sản phẩm thực tế.
-- **Cải thiện:** trải nghiệm người dùng, cấu trúc mã nguồn và tài liệu dự án.
+| React · Next.js · TypeScript | Node.js · NestJS · Express | PostgreSQL · MySQL · SQLite |
+| Tailwind CSS · Three.js | Python · FastAPI | Redis · Docker · Linux VPS |
+| Rust · Dioxus | LLM tool calling · Gemini | n8n · GitHub Actions · Git |
 
 <p align="center">
-  <sub>Mỗi dự án là một chuyến bay. Mỗi dòng code là một bước tiến.</sub>
+  <sub>Every project is a flight. Every line of code is a step forward.</sub>
 </p>

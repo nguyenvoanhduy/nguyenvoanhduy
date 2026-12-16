@@ -403,8 +403,8 @@
       <text x="52" y="154" fill="#f0f3ff" font-size="76" font-weight="700" letter-spacing="-3">ANH DUY<tspan fill="#93dce8">.</tspan></text>
       <text x="56" y="190" fill="#bfc2e6" font-size="12" letter-spacing="5">BUILD. EXPLORE. REPEAT.</text>
       <path d="M56 218 H376" stroke="url(#rule)"/>
-      <text x="56" y="248" fill="#c4c9df" font-size="16">Biến ý tưởng thành sản phẩm.</text>
-      <text x="56" y="274" fill="#8d99bd" font-size="14">Một hành trình khám phá, từng dòng code.</text>
+      <text x="56" y="248" fill="#c4c9df" font-size="16">Turning ideas into products.</text>
+      <text x="56" y="274" fill="#8d99bd" font-size="14">Web apps · AI agents · desktop apps in Rust.</text>
       <rect x="56" y="297" width="160" height="28" rx="14" fill="#182139" stroke="#39556a" stroke-opacity=".7"/>
       <circle cx="72" cy="311" r="3" fill="#8edee0"/>
       <text x="84" y="315" fill="#bee2eb" font-size="10" letter-spacing="1.5">GALAXY EXPLORER</text>

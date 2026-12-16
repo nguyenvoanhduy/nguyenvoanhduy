@@ -7,6 +7,7 @@ from pathlib import Path
 import io
 import math
 import random
+import numpy as np
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
@@ -87,8 +88,8 @@ svg = '''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBo
       <text x="52" y="154" fill="#f0f3ff" font-size="76" font-weight="700" letter-spacing="-3">ANH DUY<tspan fill="#93dce8">.</tspan></text>
       <text x="56" y="190" fill="#bfc2e6" font-size="12" letter-spacing="5">BUILD. EXPLORE. REPEAT.</text>
       <path d="M56 218 H376" stroke="url(#rule)"/>
-      <text x="56" y="248" fill="#c4c9df" font-size="16">Biến ý tưởng thành sản phẩm.</text>
-      <text x="56" y="274" fill="#8d99bd" font-size="14">Một hành trình khám phá, từng dòng code.</text>
+      <text x="56" y="248" fill="#c4c9df" font-size="16">Turning ideas into products.</text>
+      <text x="56" y="274" fill="#8d99bd" font-size="14">Web apps · AI agents · desktop apps in Rust.</text>
       <rect x="56" y="297" width="160" height="28" rx="14" fill="#182139" stroke="#39556a" stroke-opacity=".7"/>
       <circle cx="72" cy="311" r="3" fill="#8edee0"/>
       <text x="84" y="315" fill="#bee2eb" font-size="10" letter-spacing="1.5">GALAXY EXPLORER</text>
@@ -117,12 +118,26 @@ with sync_playwright() as p:
         frames.append(frame)
     frames[18].save(ASSETS / 'galaxy-preview.png')
     palette = frames[18].convert('RGB').quantize(colors=255)
+    # Dither every frame, but only encode pixels that actually changed since what is on
+    # screen: unchanged pixels become transparent (disposal=1 keeps the previous frame),
+    # so per-frame dither noise does not bloat the GIF.
     indexed = []
+    shown = None
     for frame in frames:
+        rgba = np.asarray(frame, dtype=np.int16)
         color = frame.convert('RGB').quantize(palette=palette, dither=Image.Dither.FLOYDSTEINBERG)
-        transparent = frame.getchannel('A').point(lambda alpha: 255 if alpha < 128 else 0)
-        color.paste(255, mask=transparent)
-        indexed.append(color)
+        idx = np.array(color, dtype=np.uint8)
+        clear = rgba[..., 3] < 128
+        if shown is None:
+            shown = rgba.copy()
+        else:
+            same = (np.abs(rgba - shown).max(axis=2) <= 6) & ~clear
+            idx[same] = 255
+            shown[~same] = rgba[~same]
+        idx[clear] = 255
+        out = Image.fromarray(idx, 'P')
+        out.putpalette(color.getpalette())
+        indexed.append(out)
     indexed[0].save(ASSETS / 'galaxy-banner.gif', save_all=True, append_images=indexed[1:], duration=80, loop=0, optimize=False, disposal=1, transparency=255)
     browser.close()
 print(f'Banner exported: {(ASSETS / "galaxy-banner.gif").stat().st_size / 1024:.0f} KiB, 75 frames, 6-second loop')
