@@ -1,3 +1,2 @@
-numpy
+fonttools
 Pillow
-playwright

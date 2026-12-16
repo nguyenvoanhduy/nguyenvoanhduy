@@ -1,0 +1,13 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-galaxy.svg",
+    "backgroundColor": "#080a12",
+    "foregroundColor": "#eff0f8",
+    "strongColor": "#bbf8de",
+    "weakColor": "#a0a5bc",
+    "radarColor": "#b4a0ff",
+    "growingAnimation": true,
+    "contribColors": ["#161a33", "#33287a", "#5b45c9", "#8f7bff", "#bbf8de"]
+  }
+]
